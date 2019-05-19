@@ -1,0 +1,1 @@
+![](https://habrastorage.org/webt/uw/qi/vd/uwqivdvi_ii8gvp6gpahdfq4wpy.jpeg)
