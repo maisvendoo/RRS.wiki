@@ -1,4 +1,4 @@
-# Добро пожаловать в Russain Railway Simulator (RRS)!
+# Добро пожаловать в Russian Railway Simulator (RRS)!
 
 ![2026-03-31_14-22-58_screenshot](https://github.com/user-attachments/assets/86211143-691c-4c5a-86cb-c5cd6bb58e90)
 
