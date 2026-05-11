@@ -36,3 +36,8 @@
 <p align="center">
 <img width="740" height="569" alt="image" src="https://github.com/user-attachments/assets/16499a79-5ef4-4c6e-9017-4409379fd6c2" />
 </p>
+
+Сжатие текстур выполняется в многопоточном режиме и его время зависит от мощности вашего процессора. В лог ниже списка текстур выводятся сообщения от утилиты преобразования о выполняемом действии и возможных ошибках.
+<p align="center">
+<img width="740" height="569" alt="image" src="https://github.com/user-attachments/assets/8f232f6a-da3c-4976-8304-045dba0180cd" />
+</p>
