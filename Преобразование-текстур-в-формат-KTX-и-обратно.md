@@ -19,7 +19,7 @@
 <img width="699" height="449" alt="image" src="https://github.com/user-attachments/assets/e4303ce6-ae1f-42ed-a8e2-b64f2a68367d" />
 </p>
 
-
+<p align="center">
 <img width="699" height="449" alt="image" src="https://github.com/user-attachments/assets/e4303ce6-ae1f-42ed-a8e2-b64f2a68367d" />
-
+</p>
 
