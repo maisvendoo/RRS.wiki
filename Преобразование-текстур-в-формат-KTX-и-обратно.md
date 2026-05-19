@@ -10,7 +10,9 @@
 
 Запускаем инструмент из главного меню лаунчера `Инструменты` -> `Инструменты KTX` 
 
-
+<p align="center">
+<img width="789" height="327" alt="ktxTools" src="https://github.com/user-attachments/assets/5ea5ef84-0fd8-429d-90bf-eb45e733cdb9" />
+</p>
 
 Для сжатия текстур одной модели открываем вкладку "Сжатие текстур модели". 
 
