@@ -36,3 +36,6 @@
 <p align="center">
 <img width="611" height="50" alt="toolbar_profile" src="https://github.com/user-attachments/assets/3a0c4938-7c92-47ce-8a47-2110959517a3" />
 </p>
+
+# 2. Список поездов
+
