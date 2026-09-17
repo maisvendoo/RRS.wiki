@@ -77,3 +77,11 @@
 <p align="center">
 <img width="607" height="48" alt="toolbar_timetable" src="https://github.com/user-attachments/assets/886d2ccf-d760-4c68-916e-9b9cd42bc8e8" />
 </p>
+
+# Названия станций
+
+При активации HUD, в игре становиться доступным отображение имен станций
+
+<p align="center">
+<img width="800" height="510" alt="2026-09-17_19-45-17_screenshot" src="https://github.com/user-attachments/assets/03fa3503-c67e-40be-ae51-004889b2edda" />
+</p>
