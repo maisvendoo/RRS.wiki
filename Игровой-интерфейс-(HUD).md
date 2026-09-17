@@ -91,3 +91,17 @@
 <p align="center">
 <img width="608" height="51" alt="image" src="https://github.com/user-attachments/assets/18633e97-7bb9-403f-b9b6-039a31196c97" />
 </p>
+
+# 5. Номера поездов
+
+При активаwии HUD в игровом мире над поездами отображаются их имена.
+
+<p align="center">
+<img width="800" height="510" alt="2026-09-17_21-35-08_screenshot" src="https://github.com/user-attachments/assets/5b4da2e8-6635-4e0a-9309-37e8d9088cef" />
+</p>
+
+Вы можете скрыть/показать номера поездов нажатием кнопки "Номера поездов" в верхней панели управления.
+
+<p align="center">
+<img width="613" height="59" alt="image" src="https://github.com/user-attachments/assets/e25f2cc8-7bf9-4a26-91ac-df6a3fdf3ca7" />
+</p>
