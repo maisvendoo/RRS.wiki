@@ -85,3 +85,7 @@
 <p align="center">
 <img width="800" height="510" alt="2026-09-17_19-45-17_screenshot" src="https://github.com/user-attachments/assets/03fa3503-c67e-40be-ae51-004889b2edda" />
 </p>
+
+<p align="center">
+<img width="608" height="51" alt="image" src="https://github.com/user-attachments/assets/18633e97-7bb9-403f-b9b6-039a31196c97" />
+</p>
