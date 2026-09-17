@@ -39,3 +39,8 @@
 
 # 2. Список поездов
 
+
+
+<p align="center">
+<img width="364" height="1112" alt="trains_widget" src="https://github.com/user-attachments/assets/97fb0a90-c04e-4e88-b244-d8d8f22c18d8" />
+</p>
