@@ -44,3 +44,7 @@
 <p align="center">
 <img width="364" height="1112" alt="trains_widget" src="https://github.com/user-attachments/assets/97fb0a90-c04e-4e88-b244-d8d8f22c18d8" />
 </p>
+
+<p align="center">
+<img width="609" height="48" alt="toolbar_trains" src="https://github.com/user-attachments/assets/3f1454f1-c5d1-4e19-afd0-7b123f6f64e6" />
+</p>
