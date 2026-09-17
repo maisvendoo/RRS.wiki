@@ -72,7 +72,7 @@
 <img width="510" height="276" alt="timetable_widget" src="https://github.com/user-attachments/assets/30b9d249-7be3-4781-bfed-6e9f192acc86" />
 </p>
 
-Этот виджет можно скрыть/показать нажатием кнопки "График" на верхней панели управления.
+Этот виджет можно скрыть/показать нажатием кнопки "График" на верхней панели управления. Если для поезда не задан график движения, то виджет не отображается, а кнопка "График" неактивна.
 
 <p align="center">
 <img width="607" height="48" alt="toolbar_timetable" src="https://github.com/user-attachments/assets/886d2ccf-d760-4c68-916e-9b9cd42bc8e8" />
