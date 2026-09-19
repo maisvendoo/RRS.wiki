@@ -7,7 +7,7 @@
 [![License: GPL-2.0](https://img.shields.io/badge/License-GPL--2.0-blue.svg)](https://github.com/maisvendoo/RRS/blob/v1.9.0-devel/LICENSE)
 [![Version: 1.9.0-devel](https://img.shields.io/badge/Version-1.9.0--devel-orange.svg)](https://github.com/maisvendoo/RRS/releases)
 [![Language: C++17](https://img.shields.io/badge/Language-C%2B%2B17-green.svg)](https://isocpp.org/)
-[![Platform: Windows/Linux](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey.svg)](https://github.com/maisvendoo/RRS)
+[![Platform: Windows/Linux/macOS](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/maisvendoo/RRS)
 
 ---
 
